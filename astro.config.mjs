@@ -8,6 +8,7 @@ import site from './src/data/site.json' with { type: 'json' };
 export default defineConfig({
   site: site.url,
   trailingSlash: 'ignore',
-  build: { format: 'directory' },
+  // 'file' outputs tours.html, so Cloudflare serves /tours directly (no redirect)
+  build: { format: 'file' },
   vite: { plugins: [tailwindcss()] },
 });
