@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" width="1000" height="1250" role="img" aria-label="Placeholder: Local guide / Bedouin host">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d4a26a"/><stop offset="1" stop-color="#8c3c2b"/></linearGradient></defs>
+  <rect width="1000" height="1250" fill="url(#g)"/>
+  <path d="M0 975 Q 250 725 500 900 T 1000 825 V 1250 H 0 Z" fill="#000" fill-opacity="0.12"/>
+  <path d="M0 1100 Q 300 950 600 1075 T 1000 1025 V 1250 H 0 Z" fill="#000" fill-opacity="0.12"/>
+  <g font-family="Georgia, serif" fill="#fff" text-anchor="middle">
+    <text x="500" y="525" font-size="62" font-weight="600">Local guide / Bedouin host</text>
+    <text x="500" y="606" font-size="34" font-family="Arial, sans-serif" fill-opacity="0.85">PHOTO PLACEHOLDER &#183; 4:5 &#183; 1000&#215;1250</text>
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   BRAND COLORS & FONTS
+   Change a color here and it updates across the whole site.
+   Example: bg-sand, text-terracotta, bg-teal, text-ink
+------------------------------------------------------------------- */
+@theme {
+  --color-sand: #f7f1e8;
+  --color-sand-100: #f1e7d8;
+  --color-sand-200: #e6d5bd;
+  --color-sand-300: #d4bb98;
+  --color-terracotta: #b0503a;
+  --color-terracotta-dark: #8c3c2b;
+  --color-teal: #1d5958;
+  --color-teal-dark: #133f3e;
+  --color-gold: #c9a35b;
+  --color-ink: #2b221d;
+  --color-ink-soft: #5c4f46;
+
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background-color: var(--color-sand);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
+  img { max-width: 100%; height: auto; }
+  :focus-visible {
+    outline: 2px solid var(--color-terracotta);
+    outline-offset: 3px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+}
+
+@layer components {
+  .container-x {
+    width: 100%;
+    max-width: 72rem;
+    margin-inline: auto;
+    padding-inline: 1rem;
+  }
+  @media (min-width: 640px) {
+    .container-x { padding-inline: 1.5rem; }
+  }
+  .eyebrow {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--color-terracotta);
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    padding: 0.8rem 1.5rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
+    min-height: 44px;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--color-terracotta); color: #fff; }
+  .btn-primary:hover { background: var(--color-terracotta-dark); }
+  .btn-teal { background: var(--color-teal); color: #fff; }
+  .btn-teal:hover { background: var(--color-teal-dark); }
+  .btn-outline { border: 1.5px solid currentColor; }
+  .btn-outline:hover { background: rgb(255 255 255 / 0.12); }
+  .btn-ghost { border: 1.5px solid var(--color-sand-300); color: var(--color-ink); }
+  .btn-ghost:hover { border-color: var(--color-ink); }
+}

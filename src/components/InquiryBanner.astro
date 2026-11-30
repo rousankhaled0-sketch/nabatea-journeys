@@ -1,0 +1,24 @@
+---
+import site from '../data/site.json';
+interface Props { title?: string; text?: string; }
+const {
+  title = 'Ready to see Jordan?',
+  text = 'Tell us your dates and interests. A local trip planner will reply within 24 hours with a tailored itinerary, no obligation.',
+} = Astro.props;
+const msg = encodeURIComponent(`Hi ${site.name}, I'd like help planning a trip to Jordan.`);
+---
+<section class="py-16 sm:py-20">
+  <div class="container-x">
+    <div class="relative overflow-hidden rounded-3xl bg-teal px-6 py-12 text-center text-white sm:px-12 sm:py-16">
+      <svg class="pointer-events-none absolute inset-x-0 bottom-0 w-full opacity-15" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 160 L0 110 Q150 40 300 95 T600 80 T900 100 T1200 70 L1200 160 Z" fill="#e6d5bd" />
+      </svg>
+      <h2 class="relative text-3xl sm:text-5xl">{title}</h2>
+      <p class="relative mx-auto mt-4 max-w-xl text-sand-100">{text}</p>
+      <div class="relative mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+        <a href="/contact" class="btn btn-primary">Plan Your Trip</a>
+        <a href={`https://wa.me/${site.whatsapp}?text=${msg}`} target="_blank" rel="noopener" class="btn btn-outline text-white">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,74 @@
+---
+import site from '../data/site.json';
+import nav from '../data/navigation.json';
+
+const current = Astro.url.pathname.replace(/\/$/, '') || '/';
+const isActive = (href: string) => (href === '/' ? current === '/' : current.startsWith(href));
+---
+<header class="sticky top-0 z-40 bg-sand/90 backdrop-blur border-b border-sand-200">
+  <nav class="container-x flex h-16 items-center justify-between" aria-label="Main">
+    <a href="/" class="flex items-center gap-2 font-display text-2xl font-semibold text-ink">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M4 28V14a12 12 0 0 1 24 0v14" fill="none" stroke="#b0503a" stroke-width="2.5" />
+        <path d="M10 28V16a6 6 0 0 1 12 0v12" fill="none" stroke="#1d5958" stroke-width="2.5" />
+      </svg>
+      {site.name}
+    </a>
+
+    <ul class="hidden md:flex items-center gap-8">
+      {nav.map((item) => (
+        <li>
+          <a
+            href={item.href}
+            class:list={[
+              'text-sm font-medium transition-colors hover:text-terracotta',
+              isActive(item.href) ? 'text-terracotta' : 'text-ink-soft',
+            ]}
+            aria-current={isActive(item.href) ? 'page' : undefined}
+          >{item.label}</a>
+        </li>
+      ))}
+      <li><a href="/contact" class="btn btn-primary !py-2 !px-5 text-sm">Plan Your Trip</a></li>
+    </ul>
+
+    <button
+      id="menu-toggle"
+      type="button"
+      class="md:hidden -mr-2 inline-flex h-11 w-11 items-center justify-center rounded-lg text-ink"
+      aria-controls="mobile-menu"
+      aria-expanded="false"
+      aria-label="Open menu"
+    >
+      <svg class="icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      <svg class="icon-close hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+    </button>
+  </nav>
+
+  <div id="mobile-menu" class="md:hidden hidden border-t border-sand-200 bg-sand">
+    <ul class="container-x flex flex-col py-3">
+      {nav.map((item) => (
+        <li>
+          <a
+            href={item.href}
+            class:list={['block py-3 text-lg font-medium', isActive(item.href) ? 'text-terracotta' : 'text-ink']}
+            aria-current={isActive(item.href) ? 'page' : undefined}
+          >{item.label}</a>
+        </li>
+      ))}
+      <li class="pt-2 pb-2"><a href="/contact" class="btn btn-primary w-full">Plan Your Trip</a></li>
+    </ul>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  btn?.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!open));
+    btn.setAttribute('aria-label', open ? 'Open menu' : 'Close menu');
+    menu?.classList.toggle('hidden', open);
+    btn.querySelector('.icon-open')?.classList.toggle('hidden', !open);
+    btn.querySelector('.icon-close')?.classList.toggle('hidden', open);
+  });
+</script>

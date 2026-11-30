@@ -1,0 +1,15 @@
+{
+  "name": "Nabatea Journeys",
+  "tagline": "Private tours across Jordan, guided by locals",
+  "url": "https://nabatea-journeys.pages.dev",
+  "email": "info@example.com",
+  "whatsapp": "962700000000",
+  "whatsappDisplay": "+962 7 0000 0000",
+  "phoneDisplay": "+962 7 0000 0000",
+  "address": "Amman, Jordan",
+  "formAccessKey": "YOUR_WEB3FORMS_ACCESS_KEY",
+  "social": {
+    "instagram": "https://instagram.com/",
+    "facebook": "https://facebook.com/"
+  }
+}

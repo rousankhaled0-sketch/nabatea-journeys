@@ -1,0 +1,108 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TourCard from '../components/TourCard.astro';
+import InquiryBanner from '../components/InquiryBanner.astro';
+import { featuredTours } from '../data/tours';
+
+const highlights = [
+  { title: 'Born in Jordan', text: 'Our team grew up here. We know the quiet trails, the best sunset spots and the families who host you.', icon: 'M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z' },
+  { title: 'Licensed local guides', text: 'Every guide is licensed by the Jordan Tourism Board and speaks fluent English.', icon: 'M12 3l7 3v6c0 4.4-3 7.7-7 9-4-1.3-7-4.6-7-9V6l7-3z M9 12l2 2 4-4' },
+  { title: 'Private and flexible', text: 'Your own driver and your own pace. Change plans on the day without fuss.', icon: 'M3 12h18 M12 3v18 M5 5l14 14' },
+  { title: 'Clear, honest pricing', text: 'Prices include what we say they include. No hidden fees or surprise shopping stops.', icon: 'M4 7h16v10H4z M12 10v4 M8 12h0 M16 12h0' },
+];
+
+// PLACEHOLDER NUMBERS: replace with your real figures before launch.
+const stats = [
+  { value: '12+', label: 'Years guiding in Jordan' },
+  { value: '4.9/5', label: 'Average guest rating' },
+  { value: '30+', label: 'Local guides and drivers' },
+  { value: '24h', label: 'Reply to every inquiry' },
+];
+---
+<BaseLayout
+  title="Nabatea Journeys | Private Jordan Tours: Petra, Wadi Rum & Dead Sea"
+  description="Private, locally guided tours across Jordan. Petra day trips, Wadi Rum desert nights, Dead Sea escapes and multi-day itineraries with licensed Jordanian guides."
+>
+  <!-- HERO -->
+  <section class="relative isolate overflow-hidden bg-ink text-white">
+    <!-- Hero image: replace /images/hero-petra.svg with your own photo (16:9, at least 2400x1350). -->
+    <img
+      src="/images/hero-petra.svg"
+      alt="Sunrise over the rose-red cliffs of Petra, Jordan"
+      width="2400"
+      height="1350"
+      fetchpriority="high"
+      class="absolute inset-0 -z-10 h-full w-full object-cover opacity-70"
+    />
+    <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/50 to-ink/10"></div>
+    <div class="container-x flex min-h-[80svh] flex-col justify-end pb-16 pt-28 sm:justify-center sm:pb-24">
+      <p class="eyebrow !text-gold">Private tours &middot; Jordan only</p>
+      <h1 class="mt-4 max-w-3xl text-5xl sm:text-6xl lg:text-7xl">Discover Jordan with the people who call it home</h1>
+      <p class="mt-6 max-w-xl text-lg text-sand-100">From the Treasury at Petra to a night under Wadi Rum's stars, we craft private journeys led by licensed local guides.</p>
+      <div class="mt-10 flex flex-col gap-3 sm:flex-row">
+        <a href="/tours" class="btn btn-primary">Explore Jordan Tours</a>
+        <a href="/contact" class="btn btn-outline text-white">Plan Your Trip</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY TRAVEL WITH US -->
+  <section class="py-16 sm:py-24">
+    <div class="container-x">
+      <div class="max-w-2xl">
+        <p class="eyebrow">Why travel with us</p>
+        <h2 class="mt-3 text-4xl sm:text-5xl">Jordan, done properly</h2>
+      </div>
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {highlights.map((h) => (
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-sand-200">
+            <span class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-sand-100 text-terracotta">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={h.icon} /></svg>
+            </span>
+            <h3 class="mt-5 text-2xl">{h.title}</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink-soft">{h.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED TOURS -->
+  <section class="bg-sand-100 py-16 sm:py-24">
+    <div class="container-x">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div class="max-w-2xl">
+          <p class="eyebrow">Featured tours</p>
+          <h2 class="mt-3 text-4xl sm:text-5xl">Our most-loved Jordan journeys</h2>
+        </div>
+        <a href="/tours" class="btn btn-ghost self-start sm:self-auto">View all tours &rarr;</a>
+      </div>
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {featuredTours.slice(0, 4).map((tour) => <TourCard tour={tour} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCAL EXPERTISE STRIP -->
+  <section class="py-16 sm:py-24">
+    <div class="container-x grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+      <!-- Replace with a photo of your guide or a Bedouin host (4:5 portrait, at least 1000x1250). -->
+      <img src="/images/local-expertise.svg" alt="A local Jordanian guide pouring tea for travelers in Wadi Rum" width="1000" height="1250" loading="lazy" class="aspect-[4/5] w-full max-w-md rounded-3xl object-cover justify-self-center lg:justify-self-start" />
+      <div>
+        <p class="eyebrow">Local expertise</p>
+        <h2 class="mt-3 text-4xl sm:text-5xl">Real Jordan, from the inside</h2>
+        <p class="mt-5 text-ink-soft leading-relaxed">We don't resell someone else's tours. Our guides, drivers and Bedouin hosts are part of our own network, people we've worked with for years. That means quieter routes into Petra, tea with families in Wadi Rum, and the kind of stories you won't find in a guidebook.</p>
+        <dl class="mt-10 grid grid-cols-2 gap-6">
+          {stats.map((s) => (
+            <div class="border-l-2 border-terracotta pl-4">
+              <dt class="text-sm text-ink-soft">{s.label}</dt>
+              <dd class="font-display text-3xl font-semibold text-ink">{s.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <InquiryBanner />
+</BaseLayout>

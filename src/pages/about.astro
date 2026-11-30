@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import InquiryBanner from '../components/InquiryBanner.astro';
+
+const differences = [
+  { title: 'Small and private', text: 'No big coaches. Just you, your guide and a comfortable private vehicle.' },
+  { title: 'Unhurried pace', text: 'We plan time to sit, look and talk, not just tick off sights.' },
+  { title: 'Fair to our community', text: 'Guides, drivers and Bedouin hosts are paid fairly and on time, every time.' },
+  { title: 'Here when you need us', text: 'A real person on WhatsApp before, during and after your trip.' },
+];
+
+// PLACEHOLDER TEAM: replace names, roles, bios and photos with your real team.
+// Photos: square 1:1, at least 800x800, saved in public/images/team/
+const team = [
+  { name: 'Guide Name', role: 'Founder & Lead Guide', bio: 'Born in Wadi Musa, a few kilometers from Petra. Has guided travelers through the Siq for over a decade.', image: '/images/team/guide-1.svg' },
+  { name: 'Guide Name', role: 'Wadi Rum Host', bio: 'From a Zalabia Bedouin family in Wadi Rum. Knows every canyon and the best spot for sunset tea.', image: '/images/team/guide-2.svg' },
+  { name: 'Planner Name', role: 'Trip Planner', bio: 'Based in Amman. Builds every itinerary by hand and answers your messages within 24 hours.', image: '/images/team/guide-3.svg' },
+];
+---
+<BaseLayout
+  title="About Us: Local Jordan Tour Experts"
+  description="Nabatea Journeys is a Jordanian-owned tour company. Meet our licensed local guides and learn how we create private, unhurried journeys across Jordan."
+>
+  <section class="border-b border-sand-200 bg-sand-100">
+    <div class="container-x py-14 sm:py-20">
+      <p class="eyebrow">About us</p>
+      <h1 class="mt-3 max-w-3xl text-5xl sm:text-6xl">Jordanian roots, open doors</h1>
+      <p class="mt-5 max-w-2xl text-lg text-ink-soft">We named ourselves after the Nabataeans, the traders and builders who carved Petra and welcomed travelers from across the ancient world. We're carrying on that tradition of hospitality.</p>
+    </div>
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="py-16 sm:py-24">
+    <div class="container-x grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+      <div>
+        <p class="eyebrow">Our story</p>
+        <h2 class="mt-3 text-4xl sm:text-5xl">Started by guides, not a call center</h2>
+        <div class="mt-5 space-y-4 text-ink-soft leading-relaxed">
+          <p>Nabatea Journeys began with a few local guides who were tired of seeing visitors rushed through Jordan on crowded coach tours. We knew there was a better way to experience this country: slower, more personal and closer to the people who live here.</p>
+          <p>Today we're a small team based in Amman, with guides in Petra, Wadi Rum and the Dead Sea. We only operate in Jordan, so all our time goes into knowing it well.</p>
+        </div>
+      </div>
+      <!-- Replace with a team or landscape photo (3:2 landscape, at least 1500x1000). -->
+      <img src="/images/about-story.svg" alt="Our guides with travelers overlooking the Monastery at Petra" width="1500" height="1000" loading="lazy" class="aspect-[3/2] w-full rounded-3xl object-cover" />
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="bg-ink py-16 text-white sm:py-24">
+    <div class="container-x max-w-3xl text-center">
+      <p class="eyebrow !text-gold">Our mission</p>
+      <p class="mt-5 font-display text-3xl leading-snug sm:text-4xl">"To show travelers the Jordan we love, with honesty, warmth and care, and to make sure the communities who welcome them share in the benefits."</p>
+    </div>
+  </section>
+
+  <!-- WHAT MAKES US DIFFERENT -->
+  <section class="py-16 sm:py-24">
+    <div class="container-x">
+      <div class="max-w-2xl">
+        <p class="eyebrow">What makes our tours different</p>
+        <h2 class="mt-3 text-4xl sm:text-5xl">Our travel philosophy</h2>
+      </div>
+      <div class="mt-12 grid gap-6 sm:grid-cols-2">
+        {differences.map((d, i) => (
+          <div class="flex gap-5 rounded-2xl bg-white p-6 ring-1 ring-sand-200">
+            <span class="font-display text-4xl font-semibold text-terracotta">0{i + 1}</span>
+            <div>
+              <h3 class="text-2xl">{d.title}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-soft">{d.text}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="bg-sand-100 py-16 sm:py-24">
+    <div class="container-x">
+      <div class="max-w-2xl">
+        <p class="eyebrow">Meet the team</p>
+        <h2 class="mt-3 text-4xl sm:text-5xl">The people behind your trip</h2>
+      </div>
+      <div class="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        {team.map((m) => (
+          <div>
+            <img src={m.image} alt={`Portrait of ${m.name}, ${m.role}`} width="800" height="800" loading="lazy" class="aspect-square w-full rounded-2xl object-cover" />
+            <h3 class="mt-5 text-2xl">{m.name}</h3>
+            <p class="text-sm font-medium text-terracotta">{m.role}</p>
+            <p class="mt-2 text-sm leading-relaxed text-ink-soft">{m.bio}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <InquiryBanner />
+</BaseLayout>

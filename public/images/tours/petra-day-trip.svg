@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Placeholder: Petra Treasury">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c46a4f"/><stop offset="1" stop-color="#7a3426"/></linearGradient></defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <path d="M0 702 Q 300 522 600 648 T 1200 594 V 900 H 0 Z" fill="#000" fill-opacity="0.12"/>
+  <path d="M0 792 Q 360 684 720 774 T 1200 738 V 900 H 0 Z" fill="#000" fill-opacity="0.12"/>
+  <g font-family="Georgia, serif" fill="#fff" text-anchor="middle">
+    <text x="600" y="378" font-size="56" font-weight="600">Petra Treasury</text>
+    <text x="600" y="451" font-size="31" font-family="Arial, sans-serif" fill-opacity="0.85">PHOTO PLACEHOLDER &#183; 4:3 &#183; 1200&#215;900</text>
+  </g>
+</svg>

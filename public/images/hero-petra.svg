@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1350" width="2400" height="1350" role="img" aria-label="Placeholder: Hero: Petra at sunrise">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c46a4f"/><stop offset="1" stop-color="#5a2a20"/></linearGradient></defs>
+  <rect width="2400" height="1350" fill="url(#g)"/>
+  <path d="M0 1053 Q 600 783 1200 972 T 2400 891 V 1350 H 0 Z" fill="#000" fill-opacity="0.12"/>
+  <path d="M0 1188 Q 720 1026 1440 1161 T 2400 1107 V 1350 H 0 Z" fill="#000" fill-opacity="0.12"/>
+  <g font-family="Georgia, serif" fill="#fff" text-anchor="middle">
+    <text x="1200" y="567" font-size="84" font-weight="600">Hero: Petra at sunrise</text>
+    <text x="1200" y="676" font-size="46" font-family="Arial, sans-serif" fill-opacity="0.85">PHOTO PLACEHOLDER &#183; 16:9 &#183; 2400&#215;1350</text>
+  </g>
+</svg>
