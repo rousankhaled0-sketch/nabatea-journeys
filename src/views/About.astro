@@ -1,0 +1,63 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import InquiryBanner from '../components/InquiryBanner.astro';
+import { text, type Lang } from '../i18n';
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+const t = text[lang];
+const p = t.about;
+---
+<BaseLayout lang={lang} title={p.title} description={p.description}>
+  <section class="border-b border-sand-200 bg-sand-100">
+    <div class="container-x py-14 sm:py-20">
+      <p class="eyebrow">{p.eyebrow}</p>
+      <h1 class="mt-3 max-w-3xl text-5xl sm:text-6xl">{p.h1}</h1>
+      <p class="mt-5 max-w-2xl text-lg text-ink-soft">{p.lead}</p>
+    </div>
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="py-16 sm:py-24">
+    <div class="container-x grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+      <div>
+        <p class="eyebrow">{p.storyEyebrow}</p>
+        <h2 class="mt-3 text-4xl sm:text-5xl">{p.storyTitle}</h2>
+        <div class="mt-5 space-y-4 text-ink-soft leading-relaxed">
+          {p.story.map((x) => <p>{x}</p>)}
+        </div>
+      </div>
+      <img src="/images/about-story.jpg" alt={p.storyAlt} width="1500" height="1000" loading="lazy" class="aspect-[3/2] w-full rounded-3xl object-cover" />
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="bg-ink py-16 text-white sm:py-24">
+    <div class="container-x max-w-3xl text-center">
+      <p class="eyebrow !text-gold">{p.missionEyebrow}</p>
+      <p class="mt-5 font-display text-3xl leading-snug sm:text-4xl">“{p.mission}”</p>
+    </div>
+  </section>
+
+  <!-- WHAT MAKES US DIFFERENT -->
+  <section class="py-16 sm:py-24">
+    <div class="container-x">
+      <div class="max-w-2xl">
+        <p class="eyebrow">{p.diffEyebrow}</p>
+        <h2 class="mt-3 text-4xl sm:text-5xl">{p.diffTitle}</h2>
+      </div>
+      <div class="mt-12 grid gap-6 sm:grid-cols-2">
+        {p.differences.map((d, i) => (
+          <div class="flex gap-5 rounded-2xl bg-white p-6 ring-1 ring-sand-200">
+            <span class="font-display text-4xl font-semibold text-terracotta">0{i + 1}</span>
+            <div>
+              <h3 class="text-2xl">{d.title}</h3>
+              <p class="mt-2 text-sm leading-relaxed text-ink-soft">{d.text}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <InquiryBanner lang={lang} />
+</BaseLayout>

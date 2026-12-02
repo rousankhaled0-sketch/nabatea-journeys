@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TourCard from '../components/TourCard.astro';
+import InquiryBanner from '../components/InquiryBanner.astro';
+import { tours } from '../data/tours';
+import { text, type Lang } from '../i18n';
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+const t = text[lang];
+const p = t.tours;
+const filters = (['all', 'day-trip', 'multi-day', 'desert'] as const).map((key) => ({ key, label: t.filters[key] }));
+---
+<BaseLayout lang={lang} title={p.title} description={p.description}>
+  <section class="border-b border-sand-200 bg-sand-100">
+    <div class="container-x py-14 sm:py-20">
+      <p class="eyebrow">{p.eyebrow}</p>
+      <h1 class="mt-3 max-w-3xl text-5xl sm:text-6xl">{p.h1}</h1>
+      <p class="mt-5 max-w-2xl text-lg text-ink-soft">{p.lead}</p>
+    </div>
+  </section>
+
+  <section class="py-12 sm:py-16">
+    <div class="container-x">
+      <div class="-mx-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:px-0" role="group" aria-label={t.filters.label}>
+        <div class="flex w-max gap-2">
+          {filters.map((f, i) => (
+            <button
+              type="button"
+              data-filter={f.key}
+              aria-pressed={i === 0 ? 'true' : 'false'}
+              class="filter-btn whitespace-nowrap rounded-full border border-sand-300 px-4 py-2 text-sm font-medium text-ink-soft transition-colors hover:border-ink aria-pressed:border-teal aria-pressed:bg-teal aria-pressed:text-white min-h-[44px]"
+            >{f.label}</button>
+          ))}
+        </div>
+      </div>
+
+      <p id="tour-count" data-one={t.filters.one} data-many={t.filters.many} class="mt-6 text-sm text-ink-soft" aria-live="polite">{t.filters.many.replace('{n}', String(tours.length))}</p>
+
+      <div id="tour-grid" class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {tours.map((tour) => <TourCard lang={lang} tour={tour} headingLevel="h2" />)}
+      </div>
+    </div>
+  </section>
+
+  <InquiryBanner lang={lang} title={p.bannerTitle} text={p.bannerText} />
+</BaseLayout>
+
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>('.filter-btn');
+  const cards = document.querySelectorAll<HTMLElement>('#tour-grid .tour-card');
+  const count = document.getElementById('tour-count');
+
+  function apply(filter: string) {
+    let shown = 0;
+    cards.forEach((card) => {
+      const match = filter === 'all' || card.dataset.category === filter;
+      card.hidden = !match;
+      if (match) shown++;
+    });
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filter === filter)));
+    if (count) count.textContent = shown === 1 ? count.dataset.one ?? '' : (count.dataset.many ?? '').replace('{n}', String(shown));
+  }
+
+  buttons.forEach((b) => b.addEventListener('click', () => {
+    const f = b.dataset.filter || 'all';
+    apply(f);
+    history.replaceState(null, '', f === 'all' ? location.pathname : `?type=${f}`);
+  }));
+
+  const initial = new URLSearchParams(location.search).get('type');
+  if (initial && [...buttons].some((b) => b.dataset.filter === initial)) apply(initial);
+</script>

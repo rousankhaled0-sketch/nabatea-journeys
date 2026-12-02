@@ -1,77 +1,219 @@
 [
   {
     "id": "petra-day-trip",
-    "title": "Petra Day Trip",
     "category": "day-trip",
-    "duration": "1 day",
     "days": 1,
     "priceFrom": 145,
-    "currency": "USD",
+    "currency": "EUR",
     "featured": true,
-    "image": "/images/tours/petra-day-trip.svg",
-    "imageAlt": "The Treasury (Al-Khazneh) carved into rose-red rock at Petra",
-    "summary": "Walk the Siq to the Treasury and explore the Royal Tombs and Street of Facades with a licensed local guide.",
-    "stops": ["The Siq", "Treasury (Al-Khazneh)", "Royal Tombs", "Monastery (optional hike)"],
-    "departsFrom": "Amman, Dead Sea or Aqaba"
+    "image": "/images/tours/petra-day-trip.jpg",
+    "title": {
+      "pt": "Petra num dia",
+      "en": "Petra Day Trip"
+    },
+    "duration": {
+      "pt": "1 dia",
+      "en": "1 day"
+    },
+    "imageAlt": {
+      "pt": "O Tesouro (Al-Khazneh) esculpido na rocha, em Petra",
+      "en": "The Treasury (Al-Khazneh) carved into rock at Petra"
+    },
+    "summary": {
+      "pt": "Percorra o Siq até ao Tesouro e explore os Túmulos Reais e a Rua das Fachadas com um guia local licenciado.",
+      "en": "Walk the Siq to the Treasury and explore the Royal Tombs and Street of Facades with a licensed local guide."
+    },
+    "stops": {
+      "pt": [
+        "O Siq",
+        "Tesouro (Al-Khazneh)",
+        "Túmulos Reais",
+        "Mosteiro (caminhada opcional)"
+      ],
+      "en": [
+        "The Siq",
+        "Treasury (Al-Khazneh)",
+        "Royal Tombs",
+        "Monastery (optional hike)"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Amã, Mar Morto ou Aqaba",
+      "en": "Amman, Dead Sea or Aqaba"
+    }
   },
   {
     "id": "wadi-rum-overnight",
-    "title": "Wadi Rum Desert Overnight",
     "category": "desert",
-    "duration": "2 days / 1 night",
     "days": 2,
     "priceFrom": 189,
-    "currency": "USD",
+    "currency": "EUR",
     "featured": true,
-    "image": "/images/tours/wadi-rum-overnight.svg",
-    "imageAlt": "Red sand dunes and sandstone mountains of Wadi Rum at sunset",
-    "summary": "Jeep safari through red canyons, a desert sunset, Bedouin dinner cooked underground, and a night under the stars.",
-    "stops": ["Jeep safari", "Khazali Canyon", "Sunset point", "Bedouin camp"],
-    "departsFrom": "Wadi Rum Village, Petra or Aqaba"
+    "image": "/images/tours/wadi-rum-overnight.jpg",
+    "title": {
+      "pt": "Noite no deserto de Wadi Rum",
+      "en": "Wadi Rum Desert Overnight"
+    },
+    "duration": {
+      "pt": "2 dias / 1 noite",
+      "en": "2 days / 1 night"
+    },
+    "imageAlt": {
+      "pt": "Areia e montanhas de arenito no deserto de Wadi Rum",
+      "en": "Sand and sandstone mountains in the Wadi Rum desert"
+    },
+    "summary": {
+      "pt": "Safari de jipe por desfiladeiros vermelhos, pôr do sol no deserto, jantar beduíno cozinhado debaixo da terra e uma noite sob as estrelas.",
+      "en": "Jeep safari through red canyons, a desert sunset, Bedouin dinner cooked underground, and a night under the stars."
+    },
+    "stops": {
+      "pt": [
+        "Safari de jipe",
+        "Desfiladeiro de Khazali",
+        "Miradouro do pôr do sol",
+        "Acampamento beduíno"
+      ],
+      "en": [
+        "Jeep safari",
+        "Khazali Canyon",
+        "Sunset point",
+        "Bedouin camp"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Aldeia de Wadi Rum, Petra ou Aqaba",
+      "en": "Wadi Rum Village, Petra or Aqaba"
+    }
   },
   {
     "id": "dead-sea-madaba",
-    "title": "Dead Sea & Madaba",
     "category": "day-trip",
-    "duration": "1 day",
     "days": 1,
     "priceFrom": 95,
-    "currency": "USD",
+    "currency": "EUR",
     "featured": true,
-    "image": "/images/tours/dead-sea-madaba.svg",
-    "imageAlt": "Calm turquoise water and salt formations on the Dead Sea shore",
-    "summary": "See the famous mosaic map in Madaba, look out from Mount Nebo, then float in the Dead Sea at the lowest point on Earth.",
-    "stops": ["Madaba mosaics", "Mount Nebo", "Dead Sea beach"],
-    "departsFrom": "Amman"
+    "image": "/images/tours/dead-sea-madaba.jpg",
+    "title": {
+      "pt": "Mar Morto e Madaba",
+      "en": "Dead Sea & Madaba"
+    },
+    "duration": {
+      "pt": "1 dia",
+      "en": "1 day"
+    },
+    "imageAlt": {
+      "pt": "Costa do Mar Morto, na Jordânia, junto às falésias",
+      "en": "The Dead Sea shore below cliffs in Jordan"
+    },
+    "summary": {
+      "pt": "Veja o famoso mapa em mosaico de Madaba, aprecie a vista do Monte Nebo e flutue no Mar Morto, o ponto mais baixo da Terra.",
+      "en": "See the famous mosaic map in Madaba, look out from Mount Nebo, then float in the Dead Sea at the lowest point on Earth."
+    },
+    "stops": {
+      "pt": [
+        "Mosaicos de Madaba",
+        "Monte Nebo",
+        "Praia do Mar Morto"
+      ],
+      "en": [
+        "Madaba mosaics",
+        "Mount Nebo",
+        "Dead Sea beach"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Amã",
+      "en": "Amman"
+    }
   },
   {
     "id": "jerash-ajloun",
-    "title": "Jerash & Ajloun Day Trip",
     "category": "day-trip",
-    "duration": "1 day",
     "days": 1,
     "priceFrom": 85,
-    "currency": "USD",
+    "currency": "EUR",
     "featured": false,
-    "image": "/images/tours/jerash-ajloun.svg",
-    "imageAlt": "Roman colonnade and Oval Plaza in the ancient city of Jerash",
-    "summary": "Walk the remarkably preserved Roman city of Jerash, then climb to the 12th-century Ajloun Castle in the green northern hills.",
-    "stops": ["Hadrian's Arch", "Oval Plaza", "South Theatre", "Ajloun Castle"],
-    "departsFrom": "Amman"
+    "image": "/images/tours/jerash-ajloun.jpg",
+    "title": {
+      "pt": "Jerash e Ajloun num dia",
+      "en": "Jerash & Ajloun Day Trip"
+    },
+    "duration": {
+      "pt": "1 dia",
+      "en": "1 day"
+    },
+    "imageAlt": {
+      "pt": "A Praça Oval da antiga cidade romana de Jerash",
+      "en": "The Oval Plaza in the ancient Roman city of Jerash"
+    },
+    "summary": {
+      "pt": "Passeie pela cidade romana de Jerash, notavelmente bem preservada, e suba ao Castelo de Ajloun, do século XII, nas colinas verdes do norte.",
+      "en": "Walk the remarkably preserved Roman city of Jerash, then climb to the 12th-century Ajloun Castle in the green northern hills."
+    },
+    "stops": {
+      "pt": [
+        "Arco de Adriano",
+        "Praça Oval",
+        "Teatro Sul",
+        "Castelo de Ajloun"
+      ],
+      "en": [
+        "Hadrian's Arch",
+        "Oval Plaza",
+        "South Theatre",
+        "Ajloun Castle"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Amã",
+      "en": "Amman"
+    }
   },
   {
     "id": "classic-jordan-7-day",
-    "title": "Classic Jordan 7-Day",
     "category": "multi-day",
-    "duration": "7 days / 6 nights",
     "days": 7,
     "priceFrom": 1190,
-    "currency": "USD",
+    "currency": "EUR",
     "featured": true,
-    "image": "/images/tours/classic-jordan-7-day.svg",
-    "imageAlt": "Collage of Jordan highlights: Amman Citadel, Petra and Wadi Rum",
-    "summary": "The complete Jordan journey: Amman, Jerash, Petra, Wadi Rum, Aqaba and the Dead Sea, with private driver and hand-picked hotels.",
-    "stops": ["Amman", "Jerash", "Petra", "Wadi Rum", "Aqaba", "Dead Sea"],
-    "departsFrom": "Queen Alia Airport (Amman)"
+    "image": "/images/tours/classic-jordan-7-day.jpg",
+    "title": {
+      "pt": "Jordânia clássica em 7 dias",
+      "en": "Classic Jordan 7-Day"
+    },
+    "duration": {
+      "pt": "7 dias / 6 noites",
+      "en": "7 days / 6 nights"
+    },
+    "imageAlt": {
+      "pt": "O Mosteiro (Ad Deir), em Petra",
+      "en": "The Monastery (Ad Deir) at Petra"
+    },
+    "summary": {
+      "pt": "A viagem completa pela Jordânia: Amã, Jerash, Petra, Wadi Rum, Aqaba e Mar Morto, com motorista privado e hotéis escolhidos a dedo. Voos não incluídos.",
+      "en": "The complete Jordan journey: Amman, Jerash, Petra, Wadi Rum, Aqaba and the Dead Sea, with private driver and hand-picked hotels. Flights not included."
+    },
+    "stops": {
+      "pt": [
+        "Amã",
+        "Jerash",
+        "Petra",
+        "Wadi Rum",
+        "Aqaba",
+        "Mar Morto"
+      ],
+      "en": [
+        "Amman",
+        "Jerash",
+        "Petra",
+        "Wadi Rum",
+        "Aqaba",
+        "Dead Sea"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Aeroporto Queen Alia (Amã)",
+      "en": "Queen Alia Airport (Amman)"
+    }
   }
 ]

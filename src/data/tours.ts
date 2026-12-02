@@ -1,31 +1,10 @@
-// Type definitions and labels for tours.
-// To add or edit a tour, change tours.json (not this file).
+// Types only. To add or edit a tour, change tours.json (each text has "pt" and "en").
 import toursJson from './tours.json';
-
+type Text = { pt: string; en: string };
 export type TourCategory = 'day-trip' | 'multi-day' | 'desert';
-
 export interface Tour {
-  id: string;
-  title: string;
-  category: TourCategory;
-  duration: string;
-  days: number;
-  priceFrom: number;
-  currency: string;
-  featured: boolean;
-  image: string;
-  imageAlt: string;
-  summary: string;
-  stops: string[];
-  departsFrom: string;
+  id: string; category: TourCategory; days: number; priceFrom: number; currency: string; featured: boolean; image: string;
+  title: Text; duration: Text; imageAlt: Text; summary: Text; stops: { pt: string[]; en: string[] };
 }
-
-// Labels shown on the filter buttons and card badges.
-export const categoryLabels: Record<TourCategory, string> = {
-  'day-trip': 'Day Trip',
-  'multi-day': 'Multi-Day',
-  desert: 'Desert & Adventure',
-};
-
 export const tours = toursJson as Tour[];
 export const featuredTours = tours.filter((t) => t.featured);

@@ -8,7 +8,7 @@ export const GET: APIRoute = ({ site }) => {
   const today = new Date().toISOString().slice(0, 10);
   const urls = Object.keys(pages)
     .filter((p) => !p.includes('404') && !p.includes('['))
-    .map((p) => p.replace('./', '/').replace(/index\.astro$/, '').replace(/\.astro$/, ''))
+    .map((p) => p.replace('./', '/').replace(/index\.astro$/, '').replace(/\.astro$/, '').replace(/(.)\/$/, '$1'))
     .sort()
     .map((path) => `  <url><loc>${new URL(path, site)}</loc><lastmod>${today}</lastmod></url>`)
     .join('\n');

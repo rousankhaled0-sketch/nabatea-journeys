@@ -1,12 +1,15 @@
 ---
 import site from '../data/site.json';
-import { categoryLabels, type Tour } from '../data/tours';
+import type { Tour } from '../data/tours';
+import { text, link, type Lang } from '../i18n';
 
-interface Props { tour: Tour; headingLevel?: 'h2' | 'h3'; }
-const { tour, headingLevel = 'h3' } = Astro.props;
+interface Props { tour: Tour; lang: Lang; headingLevel?: 'h2' | 'h3'; }
+const { tour, lang, headingLevel = 'h3' } = Astro.props;
+const t = text[lang];
 const Heading = headingLevel;
-const waMsg = encodeURIComponent(`Hi ${site.name}, I'm interested in the "${tour.title}" tour. Could you send me details?`);
-const price = new Intl.NumberFormat('en-US', { style: 'currency', currency: tour.currency, maximumFractionDigits: 0 }).format(tour.priceFrom);
+const title = tour.title[lang];
+const waMsg = encodeURIComponent(t.wa.tour.replace('{tour}', title));
+const price = new Intl.NumberFormat(lang === 'pt' ? 'pt-PT' : 'en-IE', { style: 'currency', currency: tour.currency, maximumFractionDigits: 0 }).format(tour.priceFrom);
 ---
 <article
   id={tour.id}
@@ -14,45 +17,29 @@ const price = new Intl.NumberFormat('en-US', { style: 'currency', currency: tour
   class="tour-card group flex flex-col overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-sand-200 transition-shadow hover:shadow-lg scroll-mt-24"
 >
   <div class="relative aspect-[4/3] overflow-hidden bg-sand-200">
-    <img
-      src={tour.image}
-      alt={tour.imageAlt}
-      width="1200"
-      height="900"
-      loading="lazy"
-      decoding="async"
-      class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-    />
-    <span class="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-teal">
-      {categoryLabels[tour.category]}
-    </span>
+    <img src={tour.image} alt={tour.imageAlt[lang]} width="1200" height="900" loading="lazy" decoding="async" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105" />
+    <span class="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-teal">{t.categories[tour.category]}</span>
   </div>
   <div class="flex flex-1 flex-col p-5 sm:p-6">
     <p class="flex items-center gap-1.5 text-sm text-ink-soft">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-      {tour.duration}
+      {tour.duration[lang]}
     </p>
-    <Heading class="mt-2 text-2xl text-ink">{tour.title}</Heading>
-    <p class="mt-2 text-sm leading-relaxed text-ink-soft">{tour.summary}</p>
-    <ul class="mt-4 flex flex-wrap gap-1.5" aria-label="Key stops">
-      {tour.stops.map((s) => <li class="rounded-full bg-sand-100 px-2.5 py-1 text-xs text-ink-soft">{s}</li>)}
+    <Heading class="mt-2 text-2xl text-ink">{title}</Heading>
+    <p class="mt-2 text-sm leading-relaxed text-ink-soft">{tour.summary[lang]}</p>
+    <ul class="mt-4 flex flex-wrap gap-1.5" aria-label={t.card.stops}>
+      {tour.stops[lang].map((s) => <li class="rounded-full bg-sand-100 px-2.5 py-1 text-xs text-ink-soft">{s}</li>)}
     </ul>
-    <div class="mt-auto flex items-end justify-between gap-3 pt-6">
+    <div class="mt-auto flex flex-wrap items-end justify-between gap-3 pt-6">
       <p class="text-sm text-ink-soft">
-        From <span class="block font-display text-2xl font-semibold text-terracotta">{price}</span>
-        <span class="text-xs">per person</span>
+        {t.card.from} <span class="block font-display text-2xl font-semibold text-terracotta">{price}</span>
+        <span class="text-xs">{t.card.perPerson}</span>
       </p>
       <div class="flex gap-2">
-        <a
-          href={`https://wa.me/${site.whatsapp}?text=${waMsg}`}
-          target="_blank"
-          rel="noopener"
-          class="inline-flex h-11 w-11 items-center justify-center rounded-full ring-1 ring-sand-300 text-teal hover:bg-sand-100"
-          aria-label={`Ask about ${tour.title} on WhatsApp`}
-        >
+        <a href={`https://wa.me/${site.whatsapp}?text=${waMsg}`} target="_blank" rel="noopener" class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full ring-1 ring-sand-300 text-teal hover:bg-sand-100" aria-label={t.wa.ask.replace('{tour}', title)}>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>
         </a>
-        <a href={`/contact?tour=${tour.id}`} class="btn btn-teal !px-4 text-sm">Inquire Now</a>
+        <a href={`${link(lang, '/contact')}?tour=${tour.id}`} class="btn btn-teal !px-4 text-sm">{t.cta.inquire}</a>
       </div>
     </div>
   </div>

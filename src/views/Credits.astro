@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import credits from '../data/credits.json';
+import { text, type Lang } from '../i18n';
+interface Props { lang: Lang; }
+const { lang } = Astro.props;
+const t = text[lang];
+const p = t.credits;
+---
+<BaseLayout lang={lang} title={p.title} description={p.description}>
+  <section class="container-x max-w-3xl py-14 sm:py-20">
+    <h1 class="text-5xl">{p.title}</h1>
+    <p class="mt-5 text-ink-soft">{p.intro}</p>
+    <ul class="mt-8 space-y-4">
+      {credits.map((c) => <li><a class="underline" href={c.source} rel="noopener" target="_blank">{c.title}</a> {p.by} {c.author}. {p.licence}: <a class="underline" href={c.licenceUrl} rel="noopener license" target="_blank">{c.licence}</a></li>)}
+    </ul>
+  </section>
+</BaseLayout>

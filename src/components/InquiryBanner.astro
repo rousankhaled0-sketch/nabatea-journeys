@@ -1,11 +1,10 @@
 ---
 import site from '../data/site.json';
-interface Props { title?: string; text?: string; }
-const {
-  title = 'Ready to see Jordan?',
-  text = 'Tell us your dates and interests. A local trip planner will reply within 24 hours with a tailored itinerary, no obligation.',
-} = Astro.props;
-const msg = encodeURIComponent(`Hi ${site.name}, I'd like help planning a trip to Jordan.`);
+import { text, link, type Lang } from '../i18n';
+interface Props { lang: Lang; title?: string; text?: string; }
+const { lang } = Astro.props;
+const t = text[lang];
+const { title = t.banner.title, text: body = t.banner.text } = Astro.props;
 ---
 <section class="py-16 sm:py-20">
   <div class="container-x">
@@ -14,10 +13,10 @@ const msg = encodeURIComponent(`Hi ${site.name}, I'd like help planning a trip t
         <path d="M0 160 L0 110 Q150 40 300 95 T600 80 T900 100 T1200 70 L1200 160 Z" fill="#e6d5bd" />
       </svg>
       <h2 class="relative text-3xl sm:text-5xl">{title}</h2>
-      <p class="relative mx-auto mt-4 max-w-xl text-sand-100">{text}</p>
+      <p class="relative mx-auto mt-4 max-w-xl text-sand-100">{body}</p>
       <div class="relative mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-        <a href="/contact" class="btn btn-primary">Plan Your Trip</a>
-        <a href={`https://wa.me/${site.whatsapp}?text=${msg}`} target="_blank" rel="noopener" class="btn btn-outline text-white">Chat on WhatsApp</a>
+        <a href={link(lang, '/contact')} class="btn btn-primary">{t.cta.plan}</a>
+        <a href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(t.wa.general)}`} target="_blank" rel="noopener" class="btn btn-outline text-white">{t.cta.whatsapp}</a>
       </div>
     </div>
   </div>

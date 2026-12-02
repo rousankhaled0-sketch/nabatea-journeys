@@ -8,17 +8,24 @@ import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
 import WhatsAppFloat from '../components/WhatsAppFloat.astro';
 import site from '../data/site.json';
+import { text, link, basePath, type Lang } from '../i18n';
 
 interface Props {
+  lang: Lang;
   title: string;
   description: string;
   image?: string;
   noindex?: boolean;
 }
 
-const { title, description, image = '/images/og-default.png', noindex = false } = Astro.props;
+const { lang, title, description, noindex = false } = Astro.props;
+const { image = lang === 'pt' ? '/images/og-pt.png' : '/images/og-default.png' } = Astro.props;
+const t = text[lang];
+const base = basePath(Astro.url.pathname);
+const ptUrl = new URL(link('pt', base), Astro.site);
+const enUrl = new URL(link('en', base), Astro.site);
 const fullTitle = title.includes(site.name) ? title : `${title} | ${site.name}`;
-const canonical = new URL(Astro.url.pathname.replace(/\.html$/, ''), Astro.site);
+const canonical = lang === 'pt' ? ptUrl : enUrl;
 const ogImage = new URL(image, Astro.site);
 
 const orgSchema = {
@@ -28,18 +35,19 @@ const orgSchema = {
   url: site.url,
   email: site.email,
   telephone: site.phoneDisplay,
-  address: { '@type': 'PostalAddress', addressLocality: 'Amman', addressCountry: 'JO' },
+  address: { '@type': 'PostalAddress', addressLocality: 'Pombal', addressCountry: 'PT' },
   areaServed: { '@type': 'Country', name: 'Jordan' },
 };
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang === 'pt' ? 'pt-PT' : 'en'}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {!noindex && <><link rel="alternate" hreflang="pt-PT" href={ptUrl} /><link rel="alternate" hreflang="en" href={enUrl} /><link rel="alternate" hreflang="x-default" href={ptUrl} /></>}
     {noindex && <meta name="robots" content="noindex" />}
     <meta name="theme-color" content="#f7f1e8" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -47,6 +55,7 @@ const orgSchema = {
 
     <!-- Open Graph / social sharing -->
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content={lang === 'pt' ? 'pt_PT' : 'en_GB'} />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
@@ -71,13 +80,13 @@ const orgSchema = {
   </head>
   <body class="min-h-screen flex flex-col">
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-white focus:px-4 focus:py-2 focus:rounded">
-      Skip to content
+      {t.skip}
     </a>
-    <Navbar />
+    <Navbar lang={lang} />
     <main id="main" class="flex-1">
       <slot />
     </main>
-    <Footer />
-    <WhatsAppFloat />
+    <Footer lang={lang} />
+    <WhatsAppFloat lang={lang} />
   </body>
 </html>
