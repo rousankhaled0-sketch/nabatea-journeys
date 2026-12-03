@@ -1,35 +1,170 @@
 {
   "tagline": "Private tours across Jordan, guided by locals",
   "skip": "Skip to content",
-  "nav": { "main": "Main", "home": "Home", "tours": "Tours", "about": "About", "contact": "Contact", "open": "Open menu", "close": "Close menu", "switch": "View in Portuguese" },
-  "cta": { "plan": "Plan Your Trip", "explore": "Explore Jordan Tours", "inquire": "Inquire Now", "all": "View all tours", "whatsapp": "Chat on WhatsApp" },
-  "wa": { "general": "Hi, I'd like help planning a trip to Jordan.", "tour": "Hi, I'm interested in the \"{tour}\" tour. Could you send me details?", "float": "Chat with us on WhatsApp", "ask": "Ask about {tour} on WhatsApp" },
-  "footer": { "blurb": "Licensed guides, private drivers and tours built around you.", "explore": "Explore", "popular": "Popular tours", "contact": "Contact", "rights": "All rights reserved.", "note": "Tours in Jordan only · Prices in euros, per person", "credits": "Photo credits" },
-  "card": { "from": "From", "perPerson": "per person", "stops": "Key stops" },
-  "categories": { "day-trip": "Day Trip", "multi-day": "Multi-Day", "desert": "Desert & Adventure" },
-  "filters": { "all": "All tours", "day-trip": "Day Trips", "multi-day": "Multi-Day", "desert": "Desert & Adventure", "label": "Filter tours", "one": "Showing 1 tour", "many": "Showing {n} tours" },
-  "banner": { "title": "Ready to see Jordan?", "text": "Tell us your dates and interests. We'll reply within 24 hours with a tailored itinerary, no obligation." },
+  "nav": {
+    "main": "Main",
+    "home": "Home",
+    "tours": "Tours",
+    "about": "About",
+    "contact": "Contact",
+    "open": "Open menu",
+    "close": "Close menu",
+    "switch": "View in Portuguese"
+  },
+  "cta": {
+    "plan": "Plan Your Trip",
+    "explore": "Explore Jordan Tours",
+    "inquire": "Inquire Now",
+    "all": "View all tours",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "wa": {
+    "general": "Hi, I'd like help planning a trip to Jordan.",
+    "tour": "Hi, I'm interested in the \"{tour}\" tour. Could you send me details?",
+    "float": "Chat with us on WhatsApp",
+    "ask": "Ask about {tour} on WhatsApp"
+  },
+  "footer": {
+    "blurb": "Licensed guides, private drivers and tours built around you.",
+    "explore": "Explore",
+    "popular": "Popular tours",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "note": "Tours in Jordan only · Prices in euros, per person",
+    "credits": "Photo credits"
+  },
+  "card": {
+    "from": "From",
+    "perPerson": "per person",
+    "stops": "Key stops"
+  },
+  "categories": {
+    "day-trip": "Day Trip",
+    "multi-day": "Multi-Day",
+    "desert": "Desert & Adventure"
+  },
+  "filters": {
+    "all": "All tours",
+    "day-trip": "Day Trips",
+    "multi-day": "Multi-Day",
+    "desert": "Desert & Adventure",
+    "label": "Filter tours",
+    "one": "Showing 1 tour",
+    "many": "Showing {n} tours"
+  },
+  "banner": {
+    "title": "Ready to see Jordan?",
+    "text": "Tell us your dates and interests. We'll reply within 24 hours with a tailored itinerary, no obligation."
+  },
   "home": {
     "title": "Nabatea Journeys | Private Jordan Tours: Petra, Wadi Rum & Dead Sea",
     "description": "Private tours across Jordan with licensed local guides and help in Portuguese. Petra, Wadi Rum desert nights, the Dead Sea and multi-day itineraries.",
     "eyebrow": "Private tours · Jordan only",
     "h1": "Discover Jordan with the people who call it home",
     "lead": "From the Treasury at Petra to a night under Wadi Rum's stars, we craft private journeys led by licensed local guides, with help in Portuguese.",
-    "heroAlt": "View over the Monastery (Ad Deir) and the mountains of Petra, Jordan",
-    "whyEyebrow": "Why travel with us", "whyTitle": "Jordan, done properly",
+    "heroAlt": "The Monastery (Ad Deir) carved into rock at Petra, under a blue sky",
+    "whyEyebrow": "Why travel with us",
+    "whyTitle": "Jordan, done properly",
     "highlights": [
-      { "title": "Roots in Jordan", "text": "Our team grew up in Jordan. We know the quiet trails, the best sunset spots and the families who host you." },
-      { "title": "Licensed local guides", "text": "Every guide is licensed by the Jordan Tourism Board and speaks fluent English. Help in Portuguese is available too." },
-      { "title": "Private and flexible", "text": "Your own driver and your own pace. Change plans on the day without fuss." },
-      { "title": "Clear, honest pricing", "text": "Prices include what we say they include. No hidden fees or surprise shopping stops." }
+      {
+        "title": "Roots in Jordan",
+        "text": "Our team grew up in Jordan. We know the quiet trails, the best sunset spots and the families who host you."
+      },
+      {
+        "title": "Licensed local guides",
+        "text": "Every guide is licensed by the Jordan Tourism Board and speaks fluent English. Help in Portuguese is available too."
+      },
+      {
+        "title": "Private and flexible",
+        "text": "Your own driver and your own pace. Change plans on the day without fuss."
+      },
+      {
+        "title": "Clear, honest pricing",
+        "text": "Prices include what we say they include. No hidden fees or surprise shopping stops."
+      }
     ],
-    "featEyebrow": "Featured tours", "featTitle": "Our Jordan journeys",
-    "expEyebrow": "Local expertise", "expTitle": "Real Jordan, from the inside",
+    "featEyebrow": "Featured tours",
+    "featTitle": "Our Jordan journeys",
+    "expEyebrow": "Local expertise",
+    "expTitle": "Real Jordan, from the inside",
     "expText": "We don't resell someone else's tours. Our guides, drivers and Bedouin hosts are part of our own network, people we've worked with for years. That means quieter routes into Petra, tea with families in Wadi Rum, and the kind of stories you won't find in a guidebook.",
-    "expAlt": "The facade of the Treasury (Al-Khazneh) at Petra", "stat": "Reply to every inquiry"
+    "expAlt": "The orange rock walls of Petra's Siq",
+    "stat": "Reply to every inquiry"
   },
-  "tours": { "title": "Jordan Tours: Petra, Wadi Rum, Dead Sea & Multi-Day Trips", "description": "Browse private Jordan tours: Petra, a Wadi Rum desert overnight, Dead Sea and Madaba, Jerash, and a 7-day Classic Jordan itinerary. From €85 per person.", "eyebrow": "Our tours", "h1": "Private tours across Jordan", "lead": "Every tour is private and can be adjusted to your dates, pace and interests. Prices are a starting point per person; ask us for an exact quote.", "bannerTitle": "Don't see quite what you want?", "bannerText": "Tell us what you'd love to see and we'll build a trip around you." },
-  "about": { "title": "About Us: Jordan Travel Specialists", "description": "Meet Nabatea Journeys: private, unhurried journeys across Jordan with licensed local guides and help in Portuguese.", "eyebrow": "About us", "h1": "Jordanian roots, open doors", "lead": "We named ourselves after the Nabataeans, the traders and builders who carved Petra and welcomed travelers from across the ancient world. We're carrying on that tradition of hospitality.", "storyEyebrow": "Our story", "storyTitle": "Jordan is all we do", "story": ["We believe there is a better way to experience Jordan than a crowded coach tour: slower, more personal and closer to the people who live there.", "You plan your trip with us in Pombal, Portugal, with help in Portuguese, and travel with licensed local guides in Jordan. Our tours are in Jordan only, so all our time goes into knowing it well."], "storyAlt": "Sundown over the desert at Wadi Rum", "missionEyebrow": "Our mission", "mission": "To show travelers the Jordan we love, with honesty, warmth and care, and to make sure the communities who welcome them share in the benefits.", "diffEyebrow": "What makes our tours different", "diffTitle": "Our travel philosophy", "differences": [ { "title": "Small and private", "text": "No big coaches. Just you, your guide and a comfortable private vehicle." }, { "title": "Unhurried pace", "text": "We plan time to sit, look and talk, not just tick off sights." }, { "title": "Fair to our community", "text": "Guides, drivers and Bedouin hosts are paid fairly and on time, every time." }, { "title": "Here when you need us", "text": "A real person on WhatsApp before, during and after your trip." } ] },
-  "contact": { "title": "Plan Your Trip to Jordan", "description": "Tell us your dates and interests and we'll reply within 24 hours with a tailored, no-obligation itinerary.", "eyebrow": "Plan your trip", "h1": "Let's plan your Jordan journey", "lead": "Share a few details and we'll reply within 24 hours with ideas and a clear quote. No payment needed to ask.", "waTitle": "WhatsApp (fastest)", "email": "Email", "mailSubject": "Jordan trip inquiry", "formSubject": "New trip inquiry", "name": "Full name", "phone": "WhatsApp / phone", "optional": "(optional)", "travelers": "Number of travelers", "date": "Approximate start date", "tour": "Tour of interest", "custom": "Not sure / custom itinerary", "message": "Tell us about your trip", "placeholder": "How many days do you have? What do you most want to see or do?", "send": "Send inquiry", "sending": "Sending...", "ok": "Thank you! We will reply within 24 hours.", "fail": "Sorry, something went wrong. Please message us on WhatsApp or email instead." },
-  "credits": { "title": "Photo credits", "description": "Authors and licences of the photos used on this site.", "intro": "These photos from Wikimedia Commons were cropped, resized and compressed. Their authors do not endorse and are not associated with this site.", "by": "by", "licence": "Licence" }
+  "tours": {
+    "title": "Jordan Tours: Petra, Wadi Rum, Dead Sea & Multi-Day Trips",
+    "description": "Browse private Jordan tours: Petra, a Wadi Rum desert overnight, Dead Sea and Madaba, Jerash, and a 7-day Classic Jordan itinerary. From €85 per person.",
+    "eyebrow": "Our tours",
+    "h1": "Private tours across Jordan",
+    "lead": "Every tour is private and can be adjusted to your dates, pace and interests. Prices are a starting point per person; ask us for an exact quote.",
+    "bannerTitle": "Don't see quite what you want?",
+    "bannerText": "Tell us what you'd love to see and we'll build a trip around you."
+  },
+  "about": {
+    "title": "About Us: Jordan Travel Specialists",
+    "description": "Meet Nabatea Journeys: private, unhurried journeys across Jordan with licensed local guides and help in Portuguese.",
+    "eyebrow": "About us",
+    "h1": "Jordanian roots, open doors",
+    "lead": "We named ourselves after the Nabataeans, the traders and builders who carved Petra and welcomed travelers from across the ancient world. We're carrying on that tradition of hospitality.",
+    "storyEyebrow": "Our story",
+    "storyTitle": "Jordan is all we do",
+    "story": [
+      "We believe there is a better way to experience Jordan than a crowded coach tour: slower, more personal and closer to the people who live there.",
+      "You plan your trip with us in Pombal, Portugal, with help in Portuguese, and travel with licensed local guides in Jordan. Our tours are in Jordan only, so all our time goes into knowing it well."
+    ],
+    "storyAlt": "A golden sky over the Wadi Rum desert",
+    "missionEyebrow": "Our mission",
+    "mission": "To show travelers the Jordan we love, with honesty, warmth and care, and to make sure the communities who welcome them share in the benefits.",
+    "diffEyebrow": "What makes our tours different",
+    "diffTitle": "Our travel philosophy",
+    "differences": [
+      {
+        "title": "Small and private",
+        "text": "No big coaches. Just you, your guide and a comfortable private vehicle."
+      },
+      {
+        "title": "Unhurried pace",
+        "text": "We plan time to sit, look and talk, not just tick off sights."
+      },
+      {
+        "title": "Fair to our community",
+        "text": "Guides, drivers and Bedouin hosts are paid fairly and on time, every time."
+      },
+      {
+        "title": "Here when you need us",
+        "text": "A real person on WhatsApp before, during and after your trip."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Plan Your Trip to Jordan",
+    "description": "Tell us your dates and interests and we'll reply within 24 hours with a tailored, no-obligation itinerary.",
+    "eyebrow": "Plan your trip",
+    "h1": "Let's plan your Jordan journey",
+    "lead": "Share a few details and we'll reply within 24 hours with ideas and a clear quote. No payment needed to ask.",
+    "waTitle": "WhatsApp (fastest)",
+    "email": "Email",
+    "mailSubject": "Jordan trip inquiry",
+    "formSubject": "New trip inquiry",
+    "name": "Full name",
+    "phone": "WhatsApp / phone",
+    "optional": "(optional)",
+    "travelers": "Number of travelers",
+    "date": "Approximate start date",
+    "tour": "Tour of interest",
+    "custom": "Not sure / custom itinerary",
+    "message": "Tell us about your trip",
+    "placeholder": "How many days do you have? What do you most want to see or do?",
+    "send": "Send inquiry",
+    "sending": "Sending...",
+    "ok": "Thank you! We will reply within 24 hours.",
+    "fail": "Sorry, something went wrong. Please message us on WhatsApp or email instead."
+  },
+  "credits": {
+    "title": "Photo credits",
+    "description": "Authors and licences of the photos used on this site.",
+    "intro": "These photos from Unsplash were cropped, resized and compressed under the Unsplash License. Their authors do not endorse and are not associated with this site.",
+    "by": "by",
+    "licence": "Licence"
+  }
 }

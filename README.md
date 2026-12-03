@@ -36,7 +36,7 @@ Until then, the form falls back to opening the visitor's email app.
 Portuguese is at `/`, English under `/en`. Change a text in both `text.pt.json` and `text.en.json`.
 
 ## Replacing photos
-Photos are in `public/images/`. Save your own JPG with the same file name and shape to replace one, then remove its entry from `src/data/credits.json`. The current photos need the credits page (Creative Commons licences).
+Photos are in `public/images/`. Save your own JPG with the same file name and shape to replace one, then remove its entry from `src/data/credits.json`. The current photos are from Unsplash (Unsplash License); the credits page names their photographers.
 
 | Photo | Ratio | Size |
 |---|---|---|
