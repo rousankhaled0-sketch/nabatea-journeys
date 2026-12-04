@@ -37,13 +37,14 @@ const year = new Date().getFullYear();
         <li><a href={`https://wa.me/${site.whatsapp}`} class="hover:text-white" rel="noopener" target="_blank">WhatsApp: {site.whatsappDisplay}</a></li>
         <li><a href={`mailto:${site.email}`} class="hover:text-white break-all">{site.email}</a></li>
         <li class="text-sand-300">{site.address}</li>
+        <li class="pt-2"><a href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-lg border border-white/30 px-3 py-2 font-semibold text-white hover:bg-white/10">{t.footer.complaints}</a></li>
       </ul>
     </div>
   </div>
   <div class="border-t border-white/10">
     <div class="container-x flex flex-col gap-2 py-6 text-xs text-sand-300 sm:flex-row sm:justify-between">
       <p>&copy; {year} {site.name}. {t.footer.rights}</p>
-      <p>{t.footer.note} &middot; <a href={link(lang, '/photo-credits')} class="underline hover:text-white">{t.footer.credits}</a></p>
+      <p>{t.footer.note} &middot; <a href={link(lang, '/privacy')} class="underline hover:text-white">{t.footer.privacy}</a> &middot; <a href={link(lang, '/photo-credits')} class="underline hover:text-white">{t.footer.credits}</a></p>
     </div>
   </div>
 </footer>

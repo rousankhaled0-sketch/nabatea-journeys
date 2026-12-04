@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import site from '../data/site.json';
 import { tours } from '../data/tours';
-import { text, type Lang } from '../i18n';
+import { text, link, type Lang } from '../i18n';
 interface Props { lang: Lang; }
 const { lang } = Astro.props;
 const t = text[lang];
@@ -79,6 +79,7 @@ const inputCls = 'mt-1.5 block w-full rounded-xl border border-sand-300 bg-white
             </label>
           </div>
 
+          <p class="mt-6 text-sm text-ink-soft" set:html={p.notice.replace('{link}', `<a class="underline" href="${link(lang, '/privacy')}">${t.footer.privacy.toLowerCase()}</a>`)} />
           <button type="submit" class="btn btn-primary mt-8 w-full sm:w-auto">{p.send}</button>
           <p id="form-status" class="mt-4 text-sm" role="status" aria-live="polite"></p>
         </form>

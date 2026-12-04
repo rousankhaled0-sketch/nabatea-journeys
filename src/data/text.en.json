@@ -31,7 +31,9 @@
     "contact": "Contact",
     "rights": "All rights reserved.",
     "note": "Tours in Jordan only · Prices in euros, per person",
-    "credits": "Photo credits"
+    "credits": "Photo credits",
+    "privacy": "Privacy policy",
+    "complaints": "Complaints book (Livro de Reclamações)"
   },
   "card": {
     "from": "From",
@@ -158,7 +160,8 @@
     "send": "Send inquiry",
     "sending": "Sending...",
     "ok": "Thank you! We will reply within 24 hours.",
-    "fail": "Sorry, something went wrong. Please message us on WhatsApp or email instead."
+    "fail": "Sorry, something went wrong. Please message us on WhatsApp or email instead.",
+    "notice": "We use your details only to reply to your request. Read more in our {link}."
   },
   "credits": {
     "title": "Photo credits",
@@ -166,5 +169,51 @@
     "intro": "These photos from Unsplash were cropped, resized and compressed under the Unsplash License. Their authors do not endorse and are not associated with this site.",
     "by": "by",
     "licence": "Licence"
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "description": "How Nabatea Journeys handles your personal data.",
+    "updated": "Last updated: December 2026",
+    "sections": [
+      {
+        "h": "Who we are",
+        "p": [
+          "Nabatea Journeys, based in Pombal, Portugal, is responsible for the personal data collected on this site. Contact: {email} · WhatsApp {whatsapp}."
+        ]
+      },
+      {
+        "h": "What data we collect",
+        "p": [
+          "Only the details you send us when you contact us by email, WhatsApp or the form: name, email, phone or WhatsApp number, number of travelers, dates, tour of interest and your message.",
+          "This site does not use advertising cookies or analytics tools."
+        ]
+      },
+      {
+        "h": "Why we use your data",
+        "p": [
+          "To reply to your request, prepare a quote and, if you book, organise your trip. Legal basis: steps taken at your request before a contract, and performance of the contract (Article 6(1)(b) GDPR). If you book, some data may have to be kept to meet legal obligations, such as tax rules."
+        ]
+      },
+      {
+        "h": "Who receives your data",
+        "p": [
+          "We do not sell your data. To work, the site and our communications use these services: Cloudflare (website hosting and email forwarding), Google (Gmail, where we receive emails, and Google Fonts, which provides the site's fonts) and WhatsApp (Meta), if you contact us that way. Some of these services may process data outside the European Union.",
+          "If you book a trip, we share the necessary details with the guides, drivers and accommodation in Jordan who provide the services."
+        ]
+      },
+      {
+        "h": "How long we keep it",
+        "p": [
+          "We keep inquiries only as long as needed to answer and follow them up. Booking data is kept for the period required by law."
+        ]
+      },
+      {
+        "h": "Your rights",
+        "p": [
+          "You can ask to access, correct, delete or restrict your data, object to its use and ask for portability, by writing to {email}.",
+          "You also have the right to complain to the Portuguese data protection authority (CNPD) at www.cnpd.pt."
+        ]
+      }
+    ]
   }
 }

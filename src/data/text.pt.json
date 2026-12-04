@@ -31,7 +31,9 @@
     "contact": "Contacto",
     "rights": "Todos os direitos reservados.",
     "note": "Viagens apenas na Jordânia · Preços em euros, por pessoa",
-    "credits": "Créditos das fotografias"
+    "credits": "Créditos das fotografias",
+    "privacy": "Política de privacidade",
+    "complaints": "Livro de Reclamações"
   },
   "card": {
     "from": "Desde",
@@ -158,7 +160,8 @@
     "send": "Enviar pedido",
     "sending": "A enviar...",
     "ok": "Obrigado! Respondemos em 24 horas.",
-    "fail": "Ocorreu um erro. Contacte-nos por WhatsApp ou email."
+    "fail": "Ocorreu um erro. Contacte-nos por WhatsApp ou email.",
+    "notice": "Usamos os seus dados apenas para responder ao seu pedido. Saiba mais na nossa {link}."
   },
   "credits": {
     "title": "Créditos das fotografias",
@@ -166,5 +169,51 @@
     "intro": "Estas fotografias do Unsplash foram recortadas, redimensionadas e comprimidas, ao abrigo da Licença Unsplash. Os autores não apoiam nem estão associados a este site.",
     "by": "por",
     "licence": "Licença"
+  },
+  "privacy": {
+    "title": "Política de privacidade",
+    "description": "Como a Nabatea Journeys trata os seus dados pessoais.",
+    "updated": "Última atualização: dezembro de 2026",
+    "sections": [
+      {
+        "h": "Quem somos",
+        "p": [
+          "A Nabatea Journeys, com sede em Pombal, Portugal, é responsável pelo tratamento dos dados pessoais recolhidos neste site. Contacto: {email} · WhatsApp {whatsapp}."
+        ]
+      },
+      {
+        "h": "Que dados recolhemos",
+        "p": [
+          "Apenas os dados que nos envia quando nos contacta por email, WhatsApp ou formulário: nome, email, telefone ou WhatsApp, número de viajantes, datas, viagem de interesse e a sua mensagem.",
+          "Este site não usa cookies de publicidade nem ferramentas de estatística."
+        ]
+      },
+      {
+        "h": "Para que usamos os seus dados",
+        "p": [
+          "Para responder ao seu pedido, preparar um orçamento e, se reservar, organizar a sua viagem. Fundamento: diligências pré-contratuais e execução do contrato a seu pedido (artigo 6.º, n.º 1, alínea b) do RGPD). Se reservar, alguns dados podem ter de ser guardados para cumprir obrigações legais, como as fiscais."
+        ]
+      },
+      {
+        "h": "Quem recebe os seus dados",
+        "p": [
+          "Não vendemos os seus dados. Para funcionar, o site e as nossas comunicações usam estes serviços: Cloudflare (alojamento do site e encaminhamento de email), Google (Gmail, onde recebemos os emails, e Google Fonts, que fornece os tipos de letra do site) e WhatsApp (Meta), se nos contactar por essa via. Alguns destes serviços podem tratar dados fora da União Europeia.",
+          "Se reservar uma viagem, partilhamos os dados necessários com os guias, motoristas e alojamentos na Jordânia que prestam os serviços."
+        ]
+      },
+      {
+        "h": "Durante quanto tempo",
+        "p": [
+          "Guardamos os pedidos de informação apenas durante o tempo necessário para lhes responder e dar seguimento. Os dados de reservas são guardados durante o prazo exigido por lei."
+        ]
+      },
+      {
+        "h": "Os seus direitos",
+        "p": [
+          "Pode pedir acesso, retificação, apagamento ou limitação dos seus dados, opor-se ao seu tratamento e pedir a sua portabilidade, escrevendo para {email}.",
+          "Tem também o direito de apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD), em www.cnpd.pt."
+        ]
+      }
+    ]
   }
 }
