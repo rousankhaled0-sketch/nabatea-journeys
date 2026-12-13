@@ -166,7 +166,7 @@
   "credits": {
     "title": "Photo credits",
     "description": "Authors and licences of the photos used on this site.",
-    "intro": "These photos from Unsplash were cropped, resized and compressed under the Unsplash License. Their authors do not endorse and are not associated with this site.",
+    "intro": "These photos from Unsplash (Unsplash License) and Wikimedia Commons (licence shown for each) were cropped, resized and compressed. The Umm Qais photo, as changed, is shared under the same CC BY-SA 4.0 licence. Their authors do not endorse and are not associated with this site.",
     "by": "by",
     "licence": "Licence"
   },
