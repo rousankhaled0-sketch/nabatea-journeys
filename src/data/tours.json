@@ -1,15 +1,56 @@
 [
   {
-    "id": "petra-day-trip",
+    "id": "amman-city-tour",
     "category": "day-trip",
     "days": 1,
-    "priceFrom": 145,
+    "priceFrom": 70,
+    "currency": "EUR",
+    "featured": false,
+    "image": "/images/tours/classic-jordan-7-day.jpg",
+    "title": {
+      "pt": "Visita à cidade de Amã",
+      "en": "Amman City Tour"
+    },
+    "duration": {
+      "pt": "1 dia",
+      "en": "1 day"
+    },
+    "imageAlt": {
+      "pt": "A Cidadela de Amã",
+      "en": "The Amman Citadel"
+    },
+    "summary": {
+      "pt": "Um dia privado na capital: a Cidadela, o Teatro Romano e as ruas e mercados da baixa de Amã.",
+      "en": "A private day in the capital: the Citadel, the Roman Theatre and the streets and markets of downtown Amman."
+    },
+    "stops": {
+      "pt": [
+        "Cidadela de Amã",
+        "Teatro Romano",
+        "Baixa de Amã"
+      ],
+      "en": [
+        "Amman Citadel",
+        "Roman Theatre",
+        "Downtown Amman"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Hotel em Amã",
+      "en": "Your hotel in Amman"
+    }
+  },
+  {
+    "id": "petra-day-tour-from-amman",
+    "category": "day-trip",
+    "days": 1,
+    "priceFrom": 195,
     "currency": "EUR",
     "featured": true,
     "image": "/images/tours/petra-day-trip.jpg",
     "title": {
-      "pt": "Petra num dia",
-      "en": "Petra Day Trip"
+      "pt": "Petra num dia, a partir de Amã",
+      "en": "Petra Day Tour from Amman"
     },
     "duration": {
       "pt": "1 dia",
@@ -20,82 +61,199 @@
       "en": "The Treasury (Al-Khazneh) carved into rock at Petra"
     },
     "summary": {
-      "pt": "Percorra o Siq até ao Tesouro e explore os Túmulos Reais e a Rua das Fachadas com um guia local licenciado.",
-      "en": "Walk the Siq to the Treasury and explore the Royal Tombs and Street of Facades with a licensed local guide."
+      "pt": "Ida e volta privada de Amã a Petra, com motorista, guia e bilhete de entrada incluídos, e lanche para levar.",
+      "en": "A private return trip from Amman to Petra with driver, guide and entrance ticket included, plus a packed lunch."
     },
     "stops": {
       "pt": [
-        "O Siq",
-        "Tesouro (Al-Khazneh)",
-        "Túmulos Reais",
-        "Mosteiro (caminhada opcional)"
+        "Motorista privado",
+        "Guia em Petra",
+        "Bilhete de entrada",
+        "Lanche"
       ],
       "en": [
-        "The Siq",
-        "Treasury (Al-Khazneh)",
-        "Royal Tombs",
-        "Monastery (optional hike)"
+        "Private driver",
+        "Petra guide",
+        "Entrance ticket",
+        "Packed lunch"
       ]
     },
     "departsFrom": {
-      "pt": "Amã, Mar Morto ou Aqaba",
-      "en": "Amman, Dead Sea or Aqaba"
+      "pt": "Hotel em Amã",
+      "en": "Your hotel in Amman"
     }
   },
   {
-    "id": "wadi-rum-overnight",
+    "id": "petra-wadi-rum-one-day",
     "category": "desert",
-    "days": 2,
-    "priceFrom": 189,
+    "days": 1,
+    "priceFrom": 120,
     "currency": "EUR",
-    "featured": true,
+    "featured": false,
     "image": "/images/tours/wadi-rum-overnight.jpg",
     "title": {
-      "pt": "Noite no deserto de Wadi Rum",
-      "en": "Wadi Rum Desert Overnight"
+      "pt": "Petra e Wadi Rum num só dia",
+      "en": "Petra & Wadi Rum in One Day"
     },
     "duration": {
-      "pt": "2 dias / 1 noite",
-      "en": "2 days / 1 night"
+      "pt": "1 dia",
+      "en": "1 day"
     },
     "imageAlt": {
-      "pt": "Montanha de arenito e céu com nuvens no deserto de Wadi Rum",
-      "en": "A sandstone mountain and cloudy sky in the Wadi Rum desert"
+      "pt": "Montanha de arenito no deserto de Wadi Rum",
+      "en": "A sandstone mountain in the Wadi Rum desert"
     },
     "summary": {
-      "pt": "Safari de jipe por desfiladeiros vermelhos, pôr do sol no deserto, jantar beduíno cozinhado debaixo da terra e uma noite sob as estrelas.",
-      "en": "Jeep safari through red canyons, a desert sunset, Bedouin dinner cooked underground, and a night under the stars."
+      "pt": "Um dia longo e intenso a partir de Amã, para ver Petra e o deserto de Wadi Rum. Mínimo de 2 pessoas.",
+      "en": "A long, full day from Amman to see both Petra and the Wadi Rum desert. Minimum 2 people."
     },
     "stops": {
       "pt": [
-        "Safari de jipe",
-        "Desfiladeiro de Khazali",
-        "Miradouro do pôr do sol",
-        "Acampamento beduíno"
+        "Petra",
+        "Deserto de Wadi Rum"
       ],
       "en": [
-        "Jeep safari",
-        "Khazali Canyon",
-        "Sunset point",
-        "Bedouin camp"
+        "Petra",
+        "Wadi Rum desert"
       ]
     },
     "departsFrom": {
-      "pt": "Aldeia de Wadi Rum, Petra ou Aqaba",
-      "en": "Wadi Rum Village, Petra or Aqaba"
+      "pt": "Hotel em Amã",
+      "en": "Your hotel in Amman"
     }
   },
   {
-    "id": "dead-sea-madaba",
+    "id": "wadi-rum-full-day-from-petra",
+    "category": "desert",
+    "days": 1,
+    "priceFrom": 90,
+    "currency": "EUR",
+    "featured": false,
+    "image": "/images/about-story.jpg",
+    "title": {
+      "pt": "Wadi Rum em 4x4, a partir de Petra",
+      "en": "Wadi Rum 4x4 Day from Petra"
+    },
+    "duration": {
+      "pt": "1 dia",
+      "en": "1 day"
+    },
+    "imageAlt": {
+      "pt": "Céu dourado sobre o deserto de Wadi Rum",
+      "en": "A golden sky over the Wadi Rum desert"
+    },
+    "summary": {
+      "pt": "Saída de Petra para um dia no deserto de Wadi Rum, com cerca de 4 horas de passeio em 4x4. Mínimo de 2 pessoas.",
+      "en": "From Petra to the Wadi Rum desert for the day, with about 4 hours exploring by 4x4. Minimum 2 people."
+    },
+    "stops": {
+      "pt": [
+        "Wadi Rum",
+        "Passeio de 4 horas em 4x4"
+      ],
+      "en": [
+        "Wadi Rum",
+        "4-hour 4x4 tour"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Petra",
+      "en": "Petra"
+    }
+  },
+  {
+    "id": "jerash-ajloun-umm-qais",
     "category": "day-trip",
     "days": 1,
-    "priceFrom": 95,
+    "priceFrom": 130,
     "currency": "EUR",
-    "featured": true,
+    "featured": false,
+    "image": "/images/tours/jerash-ajloun.jpg",
+    "title": {
+      "pt": "Jerash, Ajloun e Umm Qais",
+      "en": "Jerash, Ajloun & Umm Qais"
+    },
+    "duration": {
+      "pt": "1 dia",
+      "en": "1 day"
+    },
+    "imageAlt": {
+      "pt": "A colunata romana de Jerash",
+      "en": "The Roman colonnade at Jerash"
+    },
+    "summary": {
+      "pt": "O norte da Jordânia num dia: a cidade romana de Jerash, o Castelo de Ajloun e as ruínas de Umm Qais.",
+      "en": "Northern Jordan in a day: the Roman city of Jerash, Ajloun Castle and the ruins of Umm Qais."
+    },
+    "stops": {
+      "pt": [
+        "Jerash",
+        "Castelo de Ajloun",
+        "Umm Qais"
+      ],
+      "en": [
+        "Jerash",
+        "Ajloun Castle",
+        "Umm Qais"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Hotel em Amã",
+      "en": "Your hotel in Amman"
+    }
+  },
+  {
+    "id": "pella-jerash-umm-qais",
+    "category": "day-trip",
+    "days": 1,
+    "priceFrom": 130,
+    "currency": "EUR",
+    "featured": false,
+    "image": "/images/tours/jerash-ajloun.jpg",
+    "title": {
+      "pt": "Pella, Jerash e Umm Qais",
+      "en": "Pella, Jerash & Umm Qais"
+    },
+    "duration": {
+      "pt": "1 dia",
+      "en": "1 day"
+    },
+    "imageAlt": {
+      "pt": "A colunata romana de Jerash",
+      "en": "The Roman colonnade at Jerash"
+    },
+    "summary": {
+      "pt": "Três cidades antigas do norte: Pella, Jerash e Umm Qais, num dia privado a partir de Amã.",
+      "en": "Three ancient northern cities, Pella, Jerash and Umm Qais, on a private day from Amman."
+    },
+    "stops": {
+      "pt": [
+        "Pella",
+        "Jerash",
+        "Umm Qais"
+      ],
+      "en": [
+        "Pella",
+        "Jerash",
+        "Umm Qais"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Hotel em Amã",
+      "en": "Your hotel in Amman"
+    }
+  },
+  {
+    "id": "madaba-nebo-dead-sea",
+    "category": "day-trip",
+    "days": 1,
+    "priceFrom": 115,
+    "currency": "EUR",
+    "featured": false,
     "image": "/images/tours/dead-sea-madaba.jpg",
     "title": {
-      "pt": "Mar Morto e Madaba",
-      "en": "Dead Sea & Madaba"
+      "pt": "Madaba, Monte Nebo e Mar Morto",
+      "en": "Madaba, Mount Nebo & Dead Sea"
     },
     "duration": {
       "pt": "1 dia",
@@ -106,62 +264,261 @@
       "en": "Salt formations on the Dead Sea shore"
     },
     "summary": {
-      "pt": "Veja o famoso mapa em mosaico de Madaba, aprecie a vista do Monte Nebo e flutue no Mar Morto, o ponto mais baixo da Terra.",
-      "en": "See the famous mosaic map in Madaba, look out from Mount Nebo, then float in the Dead Sea at the lowest point on Earth."
+      "pt": "O mapa em mosaico de Madaba, a vista do Monte Nebo e tempo para flutuar no Mar Morto.",
+      "en": "The mosaic map in Madaba, the view from Mount Nebo and time to float in the Dead Sea."
     },
     "stops": {
       "pt": [
-        "Mosaicos de Madaba",
+        "Madaba",
         "Monte Nebo",
-        "Praia do Mar Morto"
+        "Mar Morto"
       ],
       "en": [
-        "Madaba mosaics",
+        "Madaba",
         "Mount Nebo",
-        "Dead Sea beach"
+        "Dead Sea"
       ]
     },
     "departsFrom": {
-      "pt": "Amã",
-      "en": "Amman"
+      "pt": "Hotel em Amã",
+      "en": "Your hotel in Amman"
     }
   },
   {
-    "id": "jerash-ajloun",
+    "id": "mount-nebo-madaba",
     "category": "day-trip",
     "days": 1,
-    "priceFrom": 85,
+    "priceFrom": 40,
     "currency": "EUR",
     "featured": false,
-    "image": "/images/tours/jerash-ajloun.jpg",
+    "image": "/images/tours/classic-jordan-7-day.jpg",
     "title": {
-      "pt": "Jerash e Ajloun num dia",
-      "en": "Jerash & Ajloun Day Trip"
+      "pt": "Monte Nebo e Madaba",
+      "en": "Mount Nebo & Madaba"
     },
     "duration": {
       "pt": "1 dia",
       "en": "1 day"
     },
     "imageAlt": {
-      "pt": "A colunata romana da Praça Oval, em Jerash",
-      "en": "The Roman colonnade of the Oval Plaza in Jerash"
+      "pt": "A Cidadela de Amã",
+      "en": "The Amman Citadel"
     },
     "summary": {
-      "pt": "Passeie pela cidade romana de Jerash, notavelmente bem preservada, e suba ao Castelo de Ajloun, do século XII, nas colinas verdes do norte.",
-      "en": "Walk the remarkably preserved Roman city of Jerash, then climb to the 12th-century Ajloun Castle in the green northern hills."
+      "pt": "Uma saída curta a partir de Amã para o Monte Nebo e o famoso mapa em mosaico de Madaba.",
+      "en": "A short trip from Amman to Mount Nebo and the famous mosaic map in Madaba."
     },
     "stops": {
       "pt": [
-        "Arco de Adriano",
-        "Praça Oval",
-        "Teatro Sul",
-        "Castelo de Ajloun"
+        "Monte Nebo",
+        "Mapa em mosaico de Madaba"
       ],
       "en": [
-        "Hadrian's Arch",
-        "Oval Plaza",
-        "South Theatre",
-        "Ajloun Castle"
+        "Mount Nebo",
+        "Madaba mosaic map"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Hotel em Amã",
+      "en": "Your hotel in Amman"
+    }
+  },
+  {
+    "id": "dead-sea-resort-day",
+    "category": "day-trip",
+    "days": 1,
+    "priceFrom": 90,
+    "currency": "EUR",
+    "featured": true,
+    "image": "/images/tours/dead-sea-madaba.jpg",
+    "title": {
+      "pt": "Dia num resort do Mar Morto",
+      "en": "Dead Sea Resort Day"
+    },
+    "duration": {
+      "pt": "1 dia",
+      "en": "1 day"
+    },
+    "imageAlt": {
+      "pt": "Formações de sal na costa do Mar Morto",
+      "en": "Salt formations on the Dead Sea shore"
+    },
+    "summary": {
+      "pt": "Um dia de praia num resort do Mar Morto, com entrada na praia e almoço buffet incluídos. Mínimo de 2 pessoas.",
+      "en": "A beach day at a Dead Sea resort, with beach entry and buffet lunch included. Minimum 2 people."
+    },
+    "stops": {
+      "pt": [
+        "Praia do resort",
+        "Almoço buffet"
+      ],
+      "en": [
+        "Resort beach",
+        "Buffet lunch"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Hotel em Amã",
+      "en": "Your hotel in Amman"
+    }
+  },
+  {
+    "id": "wadi-mujib-dead-sea",
+    "category": "desert",
+    "days": 1,
+    "priceFrom": 125,
+    "currency": "EUR",
+    "featured": false,
+    "image": "/images/tours/dead-sea-madaba.jpg",
+    "title": {
+      "pt": "Wadi Mujib e Mar Morto",
+      "en": "Wadi Mujib & Dead Sea"
+    },
+    "duration": {
+      "pt": "1 dia",
+      "en": "1 day"
+    },
+    "imageAlt": {
+      "pt": "Formações de sal na costa do Mar Morto",
+      "en": "Salt formations on the Dead Sea shore"
+    },
+    "summary": {
+      "pt": "Caminhada com água no desfiladeiro de Wadi Mujib e descanso no Mar Morto. Só de abril a outubro, para maiores de 18 anos.",
+      "en": "A water hike through the Wadi Mujib canyon, then time at the Dead Sea. April to October only, ages 18+."
+    },
+    "stops": {
+      "pt": [
+        "Desfiladeiro de Wadi Mujib",
+        "Mar Morto"
+      ],
+      "en": [
+        "Wadi Mujib canyon",
+        "Dead Sea"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Hotel em Amã",
+      "en": "Your hotel in Amman"
+    }
+  },
+  {
+    "id": "petra-3-day-hiking",
+    "category": "multi-day",
+    "days": 3,
+    "priceFrom": 130,
+    "currency": "EUR",
+    "featured": false,
+    "image": "/images/local-expertise.jpg",
+    "title": {
+      "pt": "Petra a pé em 3 dias, com guia privado",
+      "en": "3-Day Petra Hiking with Private Guide"
+    },
+    "duration": {
+      "pt": "3 dias",
+      "en": "3 days"
+    },
+    "imageAlt": {
+      "pt": "As paredes de rocha do Siq, em Petra",
+      "en": "The rock walls of Petra's Siq"
+    },
+    "summary": {
+      "pt": "Três dias a explorar Petra com guia privado: a rota principal e os Túmulos Reais, a Pequena Petra, o caminho para o Mosteiro e o Alto Lugar do Sacrifício. Bilhetes de entrada não incluídos.",
+      "en": "Three days exploring Petra with a private guide: the main trail and Royal Tombs, Little Petra, the back route to the Monastery and the High Place of Sacrifice. Entrance tickets not included."
+    },
+    "stops": {
+      "pt": [
+        "Tesouro e Túmulos Reais",
+        "Pequena Petra",
+        "Mosteiro",
+        "Alto Lugar do Sacrifício"
+      ],
+      "en": [
+        "Treasury & Royal Tombs",
+        "Little Petra",
+        "Monastery",
+        "High Place of Sacrifice"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Entrada de Petra, Wadi Musa",
+      "en": "Petra main gate, Wadi Musa"
+    }
+  },
+  {
+    "id": "petra-wadi-rum-2-days",
+    "category": "desert",
+    "days": 2,
+    "priceFrom": 310,
+    "currency": "EUR",
+    "featured": true,
+    "image": "/images/tours/wadi-rum-overnight.jpg",
+    "title": {
+      "pt": "Petra e Wadi Rum em 2 dias, com noite no deserto",
+      "en": "Petra & Wadi Rum 2 Days with a Desert Night"
+    },
+    "duration": {
+      "pt": "2 dias / 1 noite",
+      "en": "2 days / 1 night"
+    },
+    "imageAlt": {
+      "pt": "Montanha de arenito no deserto de Wadi Rum",
+      "en": "A sandstone mountain in the Wadi Rum desert"
+    },
+    "summary": {
+      "pt": "De Amã a Petra com guia, depois Wadi Rum: 3 horas de jipe com motorista beduíno e noite numa tenda com jantar e pequeno-almoço. Entradas incluídas.",
+      "en": "From Amman to Petra with a guide, then Wadi Rum: a 3-hour jeep tour with a Bedouin driver and a night in a desert tent with dinner and breakfast. Entrance fees included."
+    },
+    "stops": {
+      "pt": [
+        "Petra com guia",
+        "Jipe em Wadi Rum",
+        "Noite no deserto"
+      ],
+      "en": [
+        "Guided Petra",
+        "Wadi Rum jeep tour",
+        "Desert camp night"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Hotel em Amã",
+      "en": "Your hotel in Amman"
+    }
+  },
+  {
+    "id": "jordan-5-days",
+    "category": "multi-day",
+    "days": 5,
+    "priceFrom": 700,
+    "currency": "EUR",
+    "featured": false,
+    "image": "/images/tours/jerash-ajloun.jpg",
+    "title": {
+      "pt": "Jordânia essencial em 5 dias",
+      "en": "5-Day Jordan Highlights"
+    },
+    "duration": {
+      "pt": "5 dias / 4 noites",
+      "en": "5 days / 4 nights"
+    },
+    "imageAlt": {
+      "pt": "A colunata romana de Jerash",
+      "en": "The Roman colonnade at Jerash"
+    },
+    "summary": {
+      "pt": "Os pontos altos da Jordânia a partir de Amã, com motorista privado e hotéis incluídos. Não inclui Wadi Rum. Mínimo de 2 pessoas.",
+      "en": "The highlights of Jordan from Amman, with private driver and hotels included. Does not include Wadi Rum. Minimum 2 people."
+    },
+    "stops": {
+      "pt": [
+        "Amã",
+        "Petra",
+        "Mar Morto"
+      ],
+      "en": [
+        "Amman",
+        "Petra",
+        "Dead Sea"
       ]
     },
     "departsFrom": {
@@ -170,28 +527,28 @@
     }
   },
   {
-    "id": "classic-jordan-7-day",
+    "id": "jordan-6-days",
     "category": "multi-day",
-    "days": 7,
-    "priceFrom": 1190,
+    "days": 6,
+    "priceFrom": 805,
     "currency": "EUR",
     "featured": true,
-    "image": "/images/tours/classic-jordan-7-day.jpg",
+    "image": "/images/hero-petra.jpg",
     "title": {
-      "pt": "Jordânia clássica em 7 dias",
-      "en": "Classic Jordan 7-Day"
+      "pt": "Jordânia clássica em 6 dias",
+      "en": "Classic Jordan in 6 Days"
     },
     "duration": {
-      "pt": "7 dias / 6 noites",
-      "en": "7 days / 6 nights"
+      "pt": "6 dias / 5 noites",
+      "en": "6 days / 5 nights"
     },
     "imageAlt": {
-      "pt": "A Cidadela de Amã e a cúpula do Palácio Omíada",
-      "en": "The Amman Citadel and the dome of the Umayyad Palace"
+      "pt": "O Mosteiro (Ad Deir), em Petra",
+      "en": "The Monastery (Ad Deir) at Petra"
     },
     "summary": {
-      "pt": "A viagem completa pela Jordânia: Amã, Jerash, Petra, Wadi Rum, Aqaba e Mar Morto, com motorista privado e hotéis escolhidos a dedo. Voos não incluídos.",
-      "en": "The complete Jordan journey: Amman, Jerash, Petra, Wadi Rum, Aqaba and the Dead Sea, with private driver and hand-picked hotels. Flights not included."
+      "pt": "Amã, Jerash, Ajloun, Madaba, Monte Nebo, Karak, Petra, Wadi Rum e Mar Morto, com motorista privado, 5 noites com pequeno-almoço, guias em Petra e Jerash, entradas e receção no aeroporto. Voos não incluídos.",
+      "en": "Amman, Jerash, Ajloun, Madaba, Mount Nebo, Karak, Petra, Wadi Rum and the Dead Sea, with private driver, 5 nights with breakfast, guides in Petra and Jerash, entrance fees and airport welcome. Flights not included."
     },
     "stops": {
       "pt": [
@@ -199,7 +556,6 @@
         "Jerash",
         "Petra",
         "Wadi Rum",
-        "Aqaba",
         "Mar Morto"
       ],
       "en": [
@@ -207,13 +563,98 @@
         "Jerash",
         "Petra",
         "Wadi Rum",
-        "Aqaba",
         "Dead Sea"
       ]
     },
     "departsFrom": {
       "pt": "Aeroporto Queen Alia (Amã)",
       "en": "Queen Alia Airport (Amman)"
+    }
+  },
+  {
+    "id": "jordan-7-days",
+    "category": "multi-day",
+    "days": 7,
+    "priceFrom": 895,
+    "currency": "EUR",
+    "featured": false,
+    "image": "/images/tours/classic-jordan-7-day.jpg",
+    "title": {
+      "pt": "Grande circuito da Jordânia em 7 dias",
+      "en": "7-Day Grand Jordan Circuit"
+    },
+    "duration": {
+      "pt": "7 dias / 6 noites",
+      "en": "7 days / 6 nights"
+    },
+    "imageAlt": {
+      "pt": "A Cidadela de Amã",
+      "en": "The Amman Citadel"
+    },
+    "summary": {
+      "pt": "O circuito completo, incluindo os Castelos do Deserto Oriental e Karak, com motorista privado e hotéis incluídos. Voos não incluídos. Mínimo de 2 pessoas.",
+      "en": "The full circuit, including the Eastern Desert Castles and Karak, with private driver and hotels included. Flights not included. Minimum 2 people."
+    },
+    "stops": {
+      "pt": [
+        "Castelos do Deserto",
+        "Karak",
+        "Petra",
+        "Wadi Rum"
+      ],
+      "en": [
+        "Desert Castles",
+        "Karak",
+        "Petra",
+        "Wadi Rum"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Amã",
+      "en": "Amman"
+    }
+  },
+  {
+    "id": "jordan-8-days",
+    "category": "multi-day",
+    "days": 8,
+    "priceFrom": 1015,
+    "currency": "EUR",
+    "featured": false,
+    "image": "/images/about-story.jpg",
+    "title": {
+      "pt": "Volta à Jordânia em 8 dias",
+      "en": "8-Day Jordan Loop"
+    },
+    "duration": {
+      "pt": "8 dias / 7 noites",
+      "en": "8 days / 7 nights"
+    },
+    "imageAlt": {
+      "pt": "Céu dourado sobre o deserto de Wadi Rum",
+      "en": "A golden sky over the Wadi Rum desert"
+    },
+    "summary": {
+      "pt": "Uma volta completa a partir de Amã que inclui Aqaba, com motorista privado e hotéis incluídos. Voos não incluídos. Mínimo de 2 pessoas.",
+      "en": "A full loop from Amman that includes Aqaba, with private driver and hotels included. Flights not included. Minimum 2 people."
+    },
+    "stops": {
+      "pt": [
+        "Petra",
+        "Wadi Rum",
+        "Aqaba",
+        "Mar Morto"
+      ],
+      "en": [
+        "Petra",
+        "Wadi Rum",
+        "Aqaba",
+        "Dead Sea"
+      ]
+    },
+    "departsFrom": {
+      "pt": "Amã",
+      "en": "Amman"
     }
   }
 ]
